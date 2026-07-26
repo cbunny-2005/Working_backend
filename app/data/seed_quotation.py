@@ -7,7 +7,7 @@ seed_quotation = {
     "quotationNumber": "QT-2026-003742",
     "quotationDate": "2026-07-20",
     "status": "draft",
-    "assignee": {"name": "SuperAdmin"},
+    "assignee": {"name": "Oscar AI"},
     "from": {
         "companyName": "Drivetech Engineering",
         "address": "PLOT NO 218, Phase II, CHERLAPALLY,\nHyderabad,\nTelangana, India - 500051",

@@ -112,7 +112,7 @@ def create_quotation(data: dict | None = None) -> dict:
         "quotationNumber": _next_quotation_number(),
         "quotationDate": date.today().isoformat(),
         "status": "draft",
-        "assignee": {"name": "SuperAdmin"},
+        "assignee": {"name": "Oscar AI"},
         "from": None,
         "to": None,
         "items": [],
